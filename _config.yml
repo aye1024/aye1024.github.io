@@ -24,7 +24,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Testing testing 123...
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://aye1024.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-instagram_username: alfred._.ye1
+instagram_username: alfred._.y1
 github_username:  aye1024
 
 # Build settings

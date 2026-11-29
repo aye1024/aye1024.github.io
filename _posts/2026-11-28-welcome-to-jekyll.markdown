@@ -4,7 +4,7 @@ title:  "Published my first website!"
 date:   2026-11-28 20:10:07 -0500
 categories: coding stuffs
 ---
-Probably should have published this website much earlier, but better late than never. Testing some markdown + ruby stuff below. 
+Probably should have published this website much earlier, but better late than never. Testing some markdown stuff below. 
 
 Here's some **bold text**.
 
@@ -12,7 +12,7 @@ Here's one of my favorite commands: `docker-compose up -d`.
 
 Here's a code snippet:
 
-{% highlight ruby %}
+{% highlight python %}
 def class Solution:
   maxProfit(self, prices: List[int]) -> int:
   left = 0

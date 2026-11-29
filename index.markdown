@@ -4,3 +4,5 @@
 
 layout: home
 ---
+### Welcome to my webisite!
+This is where all my projects and cool stuff will be posted.
