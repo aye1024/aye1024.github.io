@@ -1,7 +1,5 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
 ---
-This is the home page.
+
+Welcome to my website! Check out some of my cool projects, or read about what I'm doing from my previous blog posts!
