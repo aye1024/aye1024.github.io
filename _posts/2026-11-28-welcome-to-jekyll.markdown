@@ -1,29 +1,36 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
+title:  "Published my first website!"
 date:   2026-11-28 20:10:07 -0500
-categories: jekyll update
+categories: coding stuffs
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+Probably should have published this website much earlier, but better late than never. Testing some markdown + ruby stuff below. 
 
-Jekyll requires blog post files to be named according to the following format:
+Here's some **bold text**.
 
-`YEAR-MONTH-DAY-title.MARKUP`
+Here's one of my favorite commands: `docker-compose up -d`.
 
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
-
-Jekyll also offers powerful support for code snippets:
+Here's a code snippet:
 
 {% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
+def class Solution:
+  maxProfit(self, prices: List[int]) -> int:
+  left = 0
+  right = 1
+  max_profit = 0
+  while right < len(prices):
+    profit = prices[right] - prices[left]
+    if profit < 0:
+      left = right
+      right += 1
+    else:
+      if profit > max_profit:
+      max_profit = profit
+      right += 1
+  return max_profit
+#this is my initial solution to 121. Best Time to Buy and Sell Stock
 {% endhighlight %}
 
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+Finally, here's a link to an [awesome video][awesome-video]!
 
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+[awesome-video]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
